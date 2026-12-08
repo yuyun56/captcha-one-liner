@@ -9,9 +9,9 @@ of 1 to 200 characters, not only white space, on a single line.
 from pathlib import Path
 
 LINE = (
-    "Please select every traffic light — and don't worry if you miss "
-    "the tiny sliver hiding in the corner square. Honestly, only a "
-    "robot would have caught it."
+    "Select every traffic light, please — and don't worry if you miss "
+    "the tiny sliver hiding in the corner square. Missing it is human. "
+    "Only a robot would have caught it."
 )
 
 

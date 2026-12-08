@@ -10,7 +10,7 @@ The line is spoken by the CAPTCHA itself — polite, suspicious, and
 quietly smug about the one sliver of traffic light hiding in the corner
 square:
 
-> Please select every traffic light — and don't worry if you miss the tiny sliver hiding in the corner square. Honestly, only a robot would have caught it.
+> Select every traffic light, please — and don't worry if you miss the tiny sliver hiding in the corner square. Missing it is human. Only a robot would have caught it.
 
 ## Run
 
@@ -18,5 +18,5 @@ square:
 python3 main.py
 ```
 
-This writes the one-liner (153 characters, a single line) to
+This writes the one-liner (165 characters, a single line) to
 `/output/entry.txt`.
